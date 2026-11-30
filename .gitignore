@@ -1,0 +1,6 @@
+.env
+node_modules
+.next
+uploads
+__pycache__
+*.pyc
